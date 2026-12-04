@@ -1,6 +1,6 @@
 Design,Channels,Spacing,EnvelopeHz
 A,8,log,400
-B,4,log,400
-C,16,log,400
-D,8,log,200
-E,8,linear,400
+B,16,log,400
+C,32,log,400
+D,16,log,200
+E,16,log,100
