@@ -3,7 +3,7 @@
 
 clear; clc; close all;  clear sound;
 
-audioFolder = fullfile(fileparts(mfilename('fullpath')), 'audio');
+audioFolder = fullfile(fileparts(mfilename('fullpath')), '..', 'audio');
 
 files = {'speech_house_memories.mp3', ...
          'speech_world_cup_interview.mp3', ...
@@ -54,7 +54,7 @@ function [y, Fs] = processSound(filename)
 
     %% 3.4 Write the sound to a new file
     [~, name, ~] = fileparts(filename);
-    outName = [name '_processed.wav'];
+    outName = fullfile(fileparts(mfilename('fullpath')), [name '_processed.wav']);
     audiowrite(outName, y, Fs);
     fprintf('Saved %s\n', outName);
 

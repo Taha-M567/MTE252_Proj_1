@@ -7,7 +7,7 @@
 clear; clc; close all;
 
 scriptFolder = fileparts(mfilename('fullpath'));
-audioFolder = fullfile(scriptFolder, 'audio');
+audioFolder = fullfile(scriptFolder, '..', 'audio');
 files = {
     'speech_house_memories.mp3'
     'speech_world_cup_interview.mp3'

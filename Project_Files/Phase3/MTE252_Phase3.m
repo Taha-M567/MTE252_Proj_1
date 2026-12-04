@@ -9,7 +9,7 @@ clips = {'speech_house_memories', 'speech_world_cup_interview', 'speech_lean_man
 if ~isfolder(out), mkdir(out); end
 results = table('Size',[0 3],'VariableTypes',{'string','string','double'},'VariableNames',{'Design','Clip','EnvelopeCorrelation'});
 for i = 1:numel(clips)
-    [x,originalFs] = audioread(fullfile(folder,'audio',[clips{i} '.mp3']));
+    [x,originalFs] = audioread(fullfile(folder,'..','audio',[clips{i} '.mp3']));
     x = sum(x,2);
     if originalFs ~= Fs
         x = resample(x,Fs,originalFs);

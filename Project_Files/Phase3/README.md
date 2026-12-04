@@ -1,5 +1,5 @@
 # Phase 3
-Run MTE252_Phase3.m from MATLAB (Signal Processing Toolbox). The existing audio folder has all ten input MP3 files. This generates 50 WAV files, five designs A–E, plus an objective envelope correlation CSV. Do not commit generated audio.
+Run MTE252_Phase3.m from MATLAB (Signal Processing Toolbox). The shared `../audio/` folder has all ten input MP3 files. This generates 50 WAV files, five designs A–E, plus an objective envelope correlation CSV. Do not commit generated audio.
 
 A: baseline 8 channels, log spacing, 400 Hz. B: 4 channels. C: 16 channels. D: 200 Hz envelope cutoff. E: linear spacing. All Butterworth.
 
