@@ -1,6 +1,6 @@
 # Phase 3
-Run MTE252_Phase3.m from MATLAB (Signal Processing Toolbox). The shared `../audio/` folder has all ten input MP3 files. This generates 50 WAV files, five designs A–E, plus an objective envelope correlation CSV. Do not commit generated audio.
+Run MTE252_Phase3.m from MATLAB (Signal Processing Toolbox). The shared `../audio/` folder has all ten input MP3 files. This generates 50 WAV files and envelope correlations in `phase3_outputs_v2/`. The original `phase3_outputs/` folder is the preliminary iteration and must not be used for final ratings.
 
-A: baseline 8 channels, log spacing, 400 Hz. B: 4 channels. C: 16 channels. D: 200 Hz envelope cutoff. E: linear spacing. All Butterworth.
+Revised designs (all logarithmic Butterworth, implemented as second-order sections): A: 8 channels, 400 Hz (baseline). B: 16 channels, 400 Hz (previous design C). C: 32 channels, 400 Hz. D: 16 channels, 200 Hz. E: 16 channels, 100 Hz. Informally compare a few clips before completing the final ratings. The CSV design letters refer to the revised outputs only.
 
 Four listeners fill the rating CSV (200 rows), scores 1–5, with music clips 4 and 5 using clarity and similarity only. Listen to processed clips before originals and vary order; fill original and comparison ratings separately. Higher listening-effort score means easier listening. Then run MTE252_Phase3_ScoreRatings.m. It produces the evaluation matrix and chooses the fewest-channel design within 0.10 of the highest overall score and both noisy clip scores. Original and comparison ratings need separate analysis for the report. Submit only the chosen output WAVs and a final best-design script, along with inputs and report. MATLAB execution has not yet been verified.

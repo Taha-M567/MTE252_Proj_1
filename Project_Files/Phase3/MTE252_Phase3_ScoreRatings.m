@@ -41,7 +41,7 @@ eligible=find(overall>=overall(best)-0.10 & S(:,9)>=S(best,9)-0.10 & S(:,10)>=S(
 chosen=eligible(order(1));
 fprintf('Highest score: %s (%.3f)\n',D.Design(best),overall(best));
 fprintf('Recommended: %s (%d channels, %.3f)\n',D.Design(chosen),D.Channels(chosen),overall(chosen));
-out=fullfile(folder,'phase3_outputs');
+out=fullfile(folder,'phase3_outputs_v2');
 src=fullfile(out,['design_' char(D.Design(chosen))]);
 dest=fullfile(out,'recommended_final_outputs');
 if isfolder(src)
