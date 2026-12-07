@@ -42,6 +42,7 @@ chosen=eligible(order(1));
 fprintf('Highest score: %s (%.3f)\n',D.Design(best),overall(best));
 fprintf('Recommended: %s (%d channels, %.3f)\n',D.Design(chosen),D.Channels(chosen),overall(chosen));
 out=fullfile(folder,'phase3_outputs_v2');
+if ~isfolder(out), out=fullfile(folder,'phase3_outputs'); end
 src=fullfile(out,['design_' char(D.Design(chosen))]);
 dest=fullfile(out,'recommended_final_outputs');
 if isfolder(src)
